@@ -39,7 +39,7 @@ I enjoy working with data, exploring algorithms, and understanding the mathemati
 
 My approach is based on understanding problems, experimenting with different methods, and evaluating results systematically.
 
-I'm also expanding my knowledge of **Deep Learning** and exploring **Web Development** through HTML and CSS.
+I also work with relational databases, including **Microsoft SQL Server**, **PostgreSQL**, and **MySQL**. I'm expanding my knowledge of **Deep Learning** and exploring **Web Development** through HTML and CSS.
 
 </td>
 <td width="32%" align="center" valign="middle">
@@ -184,10 +184,13 @@ I'm also expanding my knowledge of **Deep Learning** and exploring **Web Develop
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" height="55" alt="PostgreSQL and MySQL"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="55" alt="Microsoft SQL Server"/>
 </p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/SQL-2563EB?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-1E293B?style=flat-square&logo=postgresql&logoColor=4169E1"/>
 <img src="https://img.shields.io/badge/MySQL-1E293B?style=flat-square&logo=mysql&logoColor=4479A1"/>
 <img src="https://img.shields.io/badge/T--SQL-1E293B?style=flat-square&logo=microsoftsqlserver&logoColor=CC2927"/>
